@@ -7,8 +7,7 @@
     "expression-engineering": "./bin/install.js"
   },
   "files": [
-    "skills/expression-engineering/SKILL.md",
-    "skills/expression-engineering/agents/openai.yaml",
+    "skills/expression-engineering",
     "bin/install.js"
   ],
   "license": "MIT"
