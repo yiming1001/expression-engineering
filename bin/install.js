@@ -6,18 +6,17 @@ const path = require("path");
 
 const skillName = "expression-engineering";
 const repoRoot = path.resolve(__dirname, "..");
-const source = path.join(repoRoot, "SKILL.md");
+const sourceDir = path.join(repoRoot, "skills", skillName);
 const codexHome = process.env.CODEX_HOME || path.join(os.homedir(), ".codex");
 const destDir = path.join(codexHome, "skills", skillName);
-const dest = path.join(destDir, "SKILL.md");
 
-if (!fs.existsSync(source)) {
-  console.error(`Cannot find ${source}`);
+if (!fs.existsSync(path.join(sourceDir, "SKILL.md"))) {
+  console.error(`Cannot find ${path.join(sourceDir, "SKILL.md")}`);
   process.exit(1);
 }
 
-fs.mkdirSync(destDir, { recursive: true });
-fs.copyFileSync(source, dest);
+fs.rmSync(destDir, { recursive: true, force: true });
+fs.cpSync(sourceDir, destDir, { recursive: true });
 
 console.log(`Installed ${skillName} to ${destDir}`);
 console.log("Restart Codex to pick up the new skill.");

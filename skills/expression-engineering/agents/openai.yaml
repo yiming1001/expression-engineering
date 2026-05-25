@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expression Engineering"
+  short_description: "Turn ideas into audience-ready artifacts"
+  default_prompt: "Use $expression-engineering to clarify this idea, model the audience, and shape it into a Lark document plus PPT-ready outline."
