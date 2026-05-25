@@ -1,0 +1,14 @@
+{
+  "name": "expression-engineering",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Install the expression-engineering Codex skill.",
+  "bin": {
+    "expression-engineering": "./bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "bin/install.js"
+  ],
+  "license": "MIT"
+}
